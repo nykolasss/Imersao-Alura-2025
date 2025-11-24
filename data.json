@@ -1,0 +1,52 @@
+[
+{
+    "nome":"Jogos",
+    "descricao": "Os jogos eletrônicos são uma das maneiras da humanidade de se expressar.",
+    "ano":1958,
+    "link": "https://www.bbc.com/portuguese/articles/c3gyw77e6eko"
+},
+{
+    "nome":"Consoles",
+    "descricao": "O primeiro console de videogame foi o Magnavox Odyssey.",
+    "ano":1972,
+    "link": "https://pt.wikipedia.org/wiki/Magnavox_Odyssey"
+},
+{
+    "nome": "Primeiro Easter Egg",
+    "descricao": "O primeiro 'Easter Egg' conhecido em um videogame foi no jogo 'Adventure' do Atari 2600, onde o desenvolvedor Warren Robinett escondeu seu nome.",
+    "ano": 1979,
+    "link": "https://www.theguardian.com/technology/2017/mar/22/tech-easter-eggs-google-android-mac-windows"
+},
+{
+    "nome": "Origem da Nintendo",
+    "descricao": "Antes de se tornar uma gigante dos videogames, a Nintendo começou em 1889 como uma empresa que produzia cartas de baralho artesanais chamadas 'Hanafuda'. [1]",
+    "ano": 1889,
+    "link": "https://www.nintendo.co.jp/corporate/en/history/index.html"
+},
+{
+    "nome": "PlayStation era da Nintendo",
+    "descricao": "O PlayStation foi originalmente concebido como um periférico de CD-ROM para o Super Nintendo, em uma parceria entre a Sony e a Nintendo, que acabou não dando certo. [2]",
+    "ano": 1991,
+    "link": "https://www.polygon.com/2018/9/26/17905844/snes-playstation-super-disc-nintendo-sony"
+},
+{
+    "nome": "O maior jogo do mundo",
+    "descricao": "O jogo 'No Man's Sky' possui um universo gerado proceduralmente com mais de 18 quintilhões de planetas, tornando-o um dos maiores jogos já criados em termos de área explorável.",
+    "ano": 2016,
+    "link": "https://www.nomanssky.com/"
+},
+{
+    "nome":"Jogos",
+    "descricao": "Os jogos eletrônicos são uma das maneiras da humanidade de se expressar.",
+    "ano":1958,
+    "link": "https://www.bbc.com/portuguese/articles/c3gyw77e6eko"
+},
+{
+    "nome":"Consoles",
+    "descricao": "O primeiro console de videogame foi o Magnavox Odyssey.",
+    "ano":1972,
+    "link": "https://pt.wikipedia.org/wiki/Magnavox_Odyssey"
+}
+]
+
+
